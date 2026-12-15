@@ -1,0 +1,19 @@
+{
+  "name": "BugCatcherReporter",
+  "version": "0.1.0",
+  "description": "Reports errors and crashes to a Bug Catcher server. Portable C++17 core with fixed buffers and no exceptions escaping, an ESP32 HTTPClient transport and an ESP-IDF core dump reader.",
+  "keywords": "error tracking, crash reporting, bug catcher, esp32",
+  "license": "MIT",
+  "authors": [{ "name": "Jozef Môstka" }],
+  "frameworks": "*",
+  "platforms": "*",
+  "headers": ["bugcatcher/BugCatcher.h"],
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src",
+    "flags": ["-std=gnu++17"]
+  },
+  "export": {
+    "exclude": ["build", "examples/*/.pio", "tests", "curl"]
+  }
+}
